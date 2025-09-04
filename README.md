@@ -63,7 +63,7 @@ B.Tech CSE (Data Science) Student @ SRMIST
    git add README.md
    git commit -m "Added README"
    git push origin main
-   Then refresh GitHub — your project will look way more professional! 🚀
+ 
 
 
 
